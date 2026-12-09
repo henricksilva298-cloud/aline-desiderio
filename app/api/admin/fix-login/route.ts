@@ -12,7 +12,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
   }
   const passwordHash = String(body.passwordHash || '');
-  if (!/^$2[ab]$10$[./A-Za-z0-9]{53}$/.test(passwordHash)) {
+  if (!/^\$2[ab]\$10\$[./A-Za-z0-9]{53}$/.test(passwordHash)) {
     return NextResponse.json({ error: 'bad hash format' }, { status: 400 });
   }
   const sb = supabaseAdmin();
