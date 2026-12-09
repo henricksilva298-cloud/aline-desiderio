@@ -38,6 +38,11 @@ cp .env.example .env.local   # preencha as variáveis
 npm run dev
 ```
 
+## Deploy (Vercel)
+
+Projeto Vercel: `aline-desiderio-sistema` (time `karlos9`), ligado a este
+repositório, branch `main`. Cada push na `main` gera um deploy automático.
+
 ## Primeiro acesso
 
 O usuário administrador é criado diretamente na tabela `users` do Supabase
